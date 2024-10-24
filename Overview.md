@@ -1,5 +1,5 @@
 
-## Types of Placeholders
+### Types of Placeholders
 - Static
   - Values that never change (constants)
 - Dynamic global
