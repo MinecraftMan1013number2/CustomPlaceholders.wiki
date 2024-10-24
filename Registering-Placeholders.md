@@ -1,4 +1,3 @@
-## Registering Placeholders
 To register a placeholder, use one of the static `register` methods from the `ConfligPlaceholders` class. This method is overlooaded, so it is the same for all 3 types.
 For the two dynamic types, the third parameter is for an optional unformatted double - this is intended for something like if your placeholder is a timer that is managed in seconds so that you can get both the total seconds (raw) and formatted (normal) version of the placeholder. [example]
 ```java
