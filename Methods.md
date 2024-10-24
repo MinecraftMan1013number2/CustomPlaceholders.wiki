@@ -1,6 +1,6 @@
 # Get a placeholder instance
 ```java
-placeholderInstance = CustomPlaceholder.getCustomPlaceholderInstance(String placeholder)
+CustomPlaceholder placeholderInstance = CustomPlaceholder.getCustomPlaceholderInstance(String placeholder)
 ```
 
 # Applying Placeholders
