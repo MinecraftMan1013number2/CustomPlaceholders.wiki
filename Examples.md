@@ -22,3 +22,9 @@ double formattedTimer = placeholderInstance.get(); // 03:00
 // Get amount of players alive in game
 ConfigPlaceholders.register("PLAYERS_ALIVE", () -> gameHandler.getPlayersAlive().size());
 ```
+
+# Dynamic Per-Player
+```java
+// Get kills of a player
+ConfigPlaceholders.register("PLAYER_KILLS", (player) -> gameHandler.getKillsMap().get(player));
+```
