@@ -15,3 +15,10 @@ ConfigPlaceholders.replace(String input, Player player)
 ```java
 CustomPlaceholder.getCustomPlaceholderInstance(String placeholder)
 ```
+
+
+
+# Get the value from a placeholder instance
+```java
+
+```
