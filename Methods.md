@@ -15,9 +15,9 @@ To fill in the placeholders within any string, you can do
 ConfigPlaceholders.replace(String input, Player player)
 ```
 
-# Get the value from a placeholder instance
+# Getting raw value
+This will return the value supplied by the DoubleSupplier if it was set in the code. If no supplier was given, the double version of the normal placeholder will be attempted at being returned. If the normal result for the placeholder is not parsable as a double, an IllegalArgumentException is thrown.
 ```java
-CustomPlaceholder placeholderInstance = CustomPlaceholder.getCustomPlaceholderInstance("TIME_LEFT");
-double secondsLeft = placeholderInstance.getRaw(); // 180
-double formattedTimer = placeholderInstance.get(); // 03:00
+CustomPlaceholder.getRawValue(@NotNull CustomPlaceholder customPlaceholder, @Nullable Player player)
+placeholderInstance.getRaw(@Nullable Player player)
 ```
