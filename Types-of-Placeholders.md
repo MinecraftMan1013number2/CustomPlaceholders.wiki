@@ -1,6 +1,3 @@
-Welcome to the CustomPlaceholders wiki!
-
-### Types of Placeholders
 - Static
   - Values that never change (constants)
 - Dynamic global
