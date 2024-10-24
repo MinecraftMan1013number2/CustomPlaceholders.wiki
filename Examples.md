@@ -26,5 +26,5 @@ ConfigPlaceholders.register("PLAYERS_ALIVE", () -> gameHandler.getPlayersAlive()
 # Dynamic Per-Player
 ```java
 // Get kills of a player
-ConfigPlaceholders.register("PLAYER_KILLS", (player) -> gameHandler.getKillsMap().get(player));
+ConfigPlaceholders.register("PLAYER_KILLS", (player) -> player.getStatistic(Statistic.PLAYER_KILLS));
 ```
